@@ -1,0 +1,80 @@
+[
+  {
+    "shot_id": "shot_001",
+    "source_clip": "20261226 0256 33.1144060",
+    "media_id": "asset_ef95737028",
+    "start_time": 2,
+    "end_time": 3.1,
+    "duration": 1.1,
+    "motion_score": 0.72,
+    "face_present": true,
+    "brightness": 112,
+    "saturation": 28,
+    "shot_type": "action"
+  },
+  {
+    "shot_id": "shot_002",
+    "source_clip": "20261226 0310 28.4867479",
+    "media_id": "asset_65ea602bae",
+    "start_time": 4,
+    "end_time": 5.2,
+    "duration": 1.2,
+    "motion_score": 0.72,
+    "face_present": true,
+    "brightness": 112,
+    "saturation": 28,
+    "shot_type": "action"
+  },
+  {
+    "shot_id": "shot_003",
+    "source_clip": "Itachi Uchiha Naruto Shippuden",
+    "media_id": "asset_b1af8ac179",
+    "start_time": 6,
+    "end_time": 7.2,
+    "duration": 1.2,
+    "motion_score": 0.72,
+    "face_present": true,
+    "brightness": 112,
+    "saturation": 28,
+    "shot_type": "action"
+  },
+  {
+    "shot_id": "shot_004",
+    "source_clip": "20261226 0256 33.1144060",
+    "media_id": "asset_ef95737028",
+    "start_time": 8,
+    "end_time": 9.2,
+    "duration": 1.2,
+    "motion_score": 0.72,
+    "face_present": true,
+    "brightness": 112,
+    "saturation": 28,
+    "shot_type": "action"
+  },
+  {
+    "shot_id": "shot_005",
+    "source_clip": "20261226 0310 28.4867479",
+    "media_id": "asset_65ea602bae",
+    "start_time": 10,
+    "end_time": 11.2,
+    "duration": 1.2,
+    "motion_score": 0.72,
+    "face_present": true,
+    "brightness": 112,
+    "saturation": 28,
+    "shot_type": "action"
+  },
+  {
+    "shot_id": "shot_006",
+    "source_clip": "Itachi Uchiha Naruto Shippuden",
+    "media_id": "asset_b1af8ac179",
+    "start_time": 12,
+    "end_time": 13.2,
+    "duration": 1.2,
+    "motion_score": 0.72,
+    "face_present": true,
+    "brightness": 112,
+    "saturation": 28,
+    "shot_type": "action"
+  }
+]

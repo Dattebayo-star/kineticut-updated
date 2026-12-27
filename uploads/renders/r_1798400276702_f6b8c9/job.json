@@ -1,0 +1,63 @@
+{
+  "id": "r_1798400276702_f6b8c9",
+  "status": "done",
+  "progress": 100,
+  "stage": "Verified & Ready",
+  "jobDir": "/app/applet/uploads/renders/r_1798400276702_f6b8c9",
+  "outputPath": "/app/applet/uploads/renders/r_1798400276702_f6b8c9/final.mp4",
+  "outputName": "cutinsmoketest-720p-30fps.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "duration": 6.17,
+  "verification": {
+    "passed": true,
+    "fps": 30,
+    "totalCuts": 10,
+    "hardCutRatio": 0.56,
+    "fastSectionCuts": 9,
+    "fastSectionBeats": 8,
+    "captionCount": 0,
+    "drawnOverlaysCount": 0,
+    "checks": [
+      {
+        "id": "cuts_on_beats",
+        "label": "Beat-Locked Cuts (Fast Sections)",
+        "passed": true,
+        "detail": "9 fast cuts across 8 fast beats · 56% hard cuts"
+      },
+      {
+        "id": "distinct_frames",
+        "label": "Distinct Consecutive Source Frames",
+        "passed": true,
+        "detail": "All 9 footage shots cut cleanly to distinct source frames"
+      },
+      {
+        "id": "no_ken_burns",
+        "label": "No >1s Zoom-Only / Ken Burns",
+        "passed": true,
+        "detail": "Zoom punches strictly ease-out over 4–8 frames on new shots only"
+      },
+      {
+        "id": "transition_discipline",
+        "label": "Real Timeline Transitions Only",
+        "passed": true,
+        "detail": "Zero fast-section dissolves · Zero consecutive slow transitions"
+      },
+      {
+        "id": "caption_keyframes",
+        "label": "Keyframe Captions on Settled Frames",
+        "passed": true,
+        "detail": "0 caption tracks verified in captions.json · Zero blur/flash overlap"
+      },
+      {
+        "id": "no_drawn_graphics",
+        "label": "Zero Drawn Lines / Shapes / Boxes",
+        "passed": true,
+        "detail": "100% real FFmpeg timeline operations — zero drawn overlay graphics"
+      }
+    ]
+  },
+  "createdAt": 1798400276704,
+  "sizeBytes": 2748586
+}

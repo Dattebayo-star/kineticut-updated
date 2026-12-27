@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "references": [
+    {
+      "mediaId": "asset_45c7ed9144",
+      "name": "Screen Recording 2026 12 26 045801",
+      "mediaType": "video",
+      "studiedAt": "2026-12-27T20:14:56.707Z",
+      "userNotes": "Study cut rhythm, pacing shifts, and transitions.",
+      "telemetry": {
+        "duration": 46.1,
+        "detectedCuts": 92,
+        "avgShotSec": 0.5,
+        "minShotSec": 0.17,
+        "maxShotSec": 3.8,
+        "fastCutRatio": 0.84,
+        "avgLuma": 101,
+        "avgSat": 19,
+        "bpm": 145
+      },
+      "summary": "A hyper-kinetic 46.1s anime edit driven by 92 cuts (84% <= 0.7s, 0.5s average) synced to a 145 BPM tempo, oscillating between pure-white graphic cutouts, motion-blurred whips, fiery close-ups, and dark cyan-accented typography frames.",
+      "creativeIntent": "To sustain relentless visual momentum across character showcases by alternating stark luminance and color-temperature poles—white voids, molten orange-gold, and pitch-black cyan—so every rapid beat-hit feels distinctly re-energized rather than visually repetitive.",
+      "emotionalArc": "Opens with nostalgic, memory-like lightness in a white void, escalates into kinetic blur and fiery intensity at the mid-point climax, and resolves into cool, focused tension under sparse glowing typography.",
+      "uncertainties": [
+        "Exact speed-ramp easing curves and optical flow settings cannot be verified from four still frames and aggregate cut telemetry.",
+        "Whether Frame 2 is a directional whip-pan transition, a camera shake peak, or a radial zoom blur cannot be confirmed without intermediate frames.",
+        "Sub-frame audio risers, whooshes, and exact transient alignment across the 92 cuts cannot be audited from BPM alone.",
+        "Exact rotoscoping, matte feathering, and blend modes used on the white-background cutout layers (Frame 1) and circular character mask (Frame 4) remain unverified."
+      ],
+      "id": "ref_1798402496708_c329",
+      "extractedPrincipleIds": [
+        "pr_1798402496708_f99b",
+        "pr_1798402496709_4b3a",
+        "pr_1798402496709_caa8",
+        "pr_1798402496709_1421"
+      ]
+    },
+    {
+      "mediaId": "asset_6296a34054",
+      "name": "Screenshot 2026 12 26 151239",
+      "mediaType": "image",
+      "studiedAt": "2026-12-27T20:09:51.099Z",
+      "userNotes": "Study how typography blends into the scene lighting and framing.",
+      "summary": "A high-craft still frame study demonstrating how monumental background typography ('SAVE ME') is physically integrated into a dark, hazy environment through uneven light falloff, atmospheric occlusion, diagonal optical flare vectors, and stark warm-versus-cool color isolation against a small foreground character.",
+      "creativeIntent": "Create an overwhelming, emotionally raw plea where the internal cry feels like massive, inescapable architecture looming over a fragile, isolated figure—achieved by fusing text, haze, lens imperfections, and character into a single optical space.",
+      "emotionalArc": "Instant emotional tension and claustrophobic isolation—moving the eye diagonally from the vulnerable, cool-lit figure in the lower-right corner along a razor-sharp light streak into the blazing, desperate 'SAVE' before fading into the shadowed, dying 'ME'.",
+      "uncertainties": [
+        "Temporal pacing and exact frame duration cannot be inferred from a single still screenshot.",
+        "Whether the light streaks, dust particles, and typography are static, slowly drifting, or animated with keyframed camera shake/parallax is unknown.",
+        "Incoming and outgoing transitions, beat-sync timing, and audio/sound design (e.g., reverb tails, risers, vocal echo, or hard impact hits) cannot be determined from a frozen frame.",
+        "Exact edge-to-edge optical distortion behavior during camera motion cannot be observed."
+      ],
+      "id": "ref_1798402191099_f0a0",
+      "extractedPrincipleIds": [
+        "pr_1798401614514_a367",
+        "pr_1798401614515_ef40",
+        "pr_1798401614515_f917",
+        "pr_1798401614515_6a7e",
+        "pr_1798401614515_038e",
+        "pr_1798401614515_3a3c"
+      ]
+    }
+  ],
+  "principles": [
+    {
+      "id": "pr_1798402496709_1421",
+      "category": "typography",
+      "title": "Minimal Peripheral Lettering Framing a Masked Subject",
+      "principle": "Split sparse, glowing typography to the far upper edges of a dark frame while centering the character inside a crisp circular cutout below.",
+      "whyItWorks": "Wide-spaced edge lettering establishes a graphic rhythm and negative-space tension without competing with the character's eyes, reinforcing our cyan-versus-darkness focal hierarchy.",
+      "whenToUse": "Staccato lyric hits, character initials, or beat-synced title cards inside fast dark-mode montages.",
+      "whenToAvoid": "Multi-word subtitles or informational titles where split spacing slows reading speed.",
+      "confidence": 0.84,
+      "weight": 1,
+      "sourceRefIds": [
+        "ref_1798402496708_c329"
+      ],
+      "sourceRefNames": [
+        "Screen Recording 2026 12 26 045801"
+      ],
+      "updatedAt": "2026-12-27T20:14:56.708Z"
+    },
+    {
+      "id": "pr_1798402496709_caa8",
+      "category": "motion_flow",
+      "title": "Abstract Blur Bridges Between Recognizable Frames",
+      "principle": "Insert brief, heavily motion-blurred directional frames (like Frame 2) between crisp, detailed character compositions to absorb abrupt spatial jumps.",
+      "whyItWorks": "Short optical-blur frames trick the eye into reading a continuous whip of physical energy between two unrelated shots, hiding hard cut seams without softening the whole edit.",
+      "whenToUse": "Fast-paced transitions between mismatched framing sizes, angles, or locations that still need to feel kinetically connected.",
+      "whenToAvoid": "Slow reflective edits or consecutive cuts where constant smearing obscures key subject expressions and fatigues the viewer.",
+      "confidence": 0.78,
+      "weight": 1,
+      "sourceRefIds": [
+        "ref_1798402496708_c329"
+      ],
+      "sourceRefNames": [
+        "Screen Recording 2026 12 26 045801"
+      ],
+      "updatedAt": "2026-12-27T20:14:56.708Z"
+    },
+    {
+      "id": "pr_1798402496709_4b3a",
+      "category": "transitions",
+      "title": "Luminance & Palette Polarity Flips as Hard-Cut Energy",
+      "principle": "Cut directly between opposing visual poles—pure-white high-key cutouts, saturated fiery warm close-ups, and dark cool-accented black frames—instead of relying on slow dissolves.",
+      "whyItWorks": "Extreme brightness and temperature jumps create an instant perceptual impact on the retina, giving hard cuts the punch of a visual drum hit without muddying rhythm.",
+      "whenToUse": "When switching characters, eras, or emotional states on major musical drops or section transitions in fast edits.",
+      "whenToAvoid": "Seamless narrative continuity sequences where abrupt exposure shifts would break spatial immersion or cause eye strain.",
+      "confidence": 0.87,
+      "weight": 1,
+      "sourceRefIds": [
+        "ref_1798402496708_c329"
+      ],
+      "sourceRefNames": [
+        "Screen Recording 2026 12 26 045801"
+      ],
+      "updatedAt": "2026-12-27T20:14:56.708Z"
+    },
+    {
+      "id": "pr_1798402496708_f99b",
+      "category": "pacing",
+      "title": "Micro-Cut Density Anchored by Macro Breathers",
+      "principle": "Pair an aggressive fast-cut baseline (84% of shots <= 0.7s, 0.5s average) with rare elongated holds up to 3.8s to reset viewer comprehension.",
+      "whyItWorks": "Sustained sub-second cutting locks the viewer into pure kinetic momentum at 145 BPM, while occasional multi-second holds prevent sensory fatigue and make the surrounding rapid bursts feel even faster.",
+      "whenToUse": "High-energy AMVs, music-driven hype reels, and beat-locked action montages where relentless rhythm is the primary hook.",
+      "whenToAvoid": "Dialogue-driven storytelling, subtle emotional performances, or tutorials where viewers need time to absorb information.",
+      "confidence": 0.91,
+      "weight": 1,
+      "sourceRefIds": [
+        "ref_1798402496708_c329"
+      ],
+      "sourceRefNames": [
+        "Screen Recording 2026 12 26 045801"
+      ],
+      "updatedAt": "2026-12-27T20:14:56.708Z"
+    },
+    {
+      "id": "pr_1798401614515_3a3c",
+      "category": "sequencing",
+      "title": "Dual-Anchor Diagonal Composition for Eye-Trace Readiness",
+      "principle": "Organize complex still or graphic frames around two opposing visual anchors linked by a strong diagonal axis—here, the cool subject at bottom-right and warm lit text at upper-left—leaving darker atmospheric breathing room along the center corridor.",
+      "whyItWorks": "Diagonal opposition generates inherent kinetic tension inside even a frozen image and establishes a clear visual pathway across the frame. In multi-shot sequencing, keeping clean opposing anchors allows an editor to guide viewer gaze deliberately from one corner into the next shot's focal point rather than scattering attention across the center.",
+      "whenToUse": "When designing high-impact bridge frames, graphic title hits, or match-composition stills meant to sustain visual energy between fast rhythmic cuts without relying on motion blur.",
+      "whenToAvoid": "Avoid overusing tight symmetrical diagonals in rapid-fire montages where inconsistent anchor flips could trigger jarring eye-trace whip, especially since the exact incoming/outgoing cut anchors of this single reference frame remain unknown.",
+      "confidence": 0.72,
+      "weight": 1.18,
+      "sourceRefIds": [
+        "ref_1798401614514_66b8",
+        "ref_1798402191099_f0a0"
+      ],
+      "sourceRefNames": [
+        "Screenshot 2026 12 26 151239"
+      ],
+      "updatedAt": "2026-12-27T20:09:51.099Z"
+    },
+    {
+      "id": "pr_1798401614515_038e",
+      "category": "vfx_compositing",
+      "title": "Haze-Lifted Warm Shadows Over Pure Black Void",
+      "principle": "Avoid sterile #000000 backgrounds behind bright optical flares and dark colored typography; lift the shadow floor into textured charcoal-brown haze layered with soft volumetric clouding and faint floating dust so dark elements retain subtle separation.",
+      "whyItWorks": "Pure digital black traps graphic elements in a flat void with zero depth cues. Gently lifted, textured shadows simulate light scattering through smoky air, creating a tangible midground volume that gives deep red letters room to breathe and lets specular streaks feel illuminated rather than drawn on.",
+      "whenToUse": "For dark low-key edits, moody lyric frames, dream sequences, neon-noir scenes, or title cards built around glowing text and volumetric light streaks.",
+      "whenToAvoid": "Avoid lifting shadows excessively in ultra-crisp high-contrast graphic silhouettes, pitch-black OLED-style minimalism, or footage already suffering from flat log-grade washout where deeper contrast anchors are needed.",
+      "confidence": 0.84,
+      "weight": 1.18,
+      "sourceRefIds": [
+        "ref_1798401614514_66b8",
+        "ref_1798402191099_f0a0"
+      ],
+      "sourceRefNames": [
+        "Screenshot 2026 12 26 151239"
+      ],
+      "updatedAt": "2026-12-27T20:09:51.099Z"
+    },
+    {
+      "id": "pr_1798401614515_6a7e",
+      "category": "storytelling",
+      "title": "Scale Disparity and Vector Leading Lines",
+      "principle": "Anchor a vulnerable, turned-away human silhouette in a low corner opposite monumental environmental typography, and bisect the negative space between them with a crisp diagonal light streak that physically points from subject toward message.",
+      "whyItWorks": "Extreme scale imbalance visually compresses emotional weight onto the subject, making them appear crushed by their own thoughts. Turning the face away invites viewer projection, while the diagonal beam acts as an unmistakable sightline vector that pulls the eye directly from personal isolation to the spoken plea without requiring heavy-handed camera zoom cues.",
+      "whenToUse": "During introspective drops, emotional revelations, cliffhangers, or character-defining moments where minimal raw footage must communicate overwhelming internal stakes.",
+      "whenToAvoid": "Avoid during triumphant hero reveals, ensemble group beats, or comedic dialogue where monumental oppressive framing and lonely corner placement fight the tone.",
+      "confidence": 0.86,
+      "weight": 1.18,
+      "sourceRefIds": [
+        "ref_1798401614514_66b8",
+        "ref_1798402191099_f0a0"
+      ],
+      "sourceRefNames": [
+        "Screenshot 2026 12 26 151239"
+      ],
+      "updatedAt": "2026-12-27T20:09:51.099Z"
+    },
+    {
+      "id": "pr_1798401614515_ef40",
+      "category": "color",
+      "title": "Isolated Complementary Accent for Instant Subject Hierarchy",
+      "principle": "Keep the overwhelming majority of the frame—background, haze, typography, and flares—locked inside a cohesive warm-dark palette (charcoal sepia shadows, muted crimson, amber bloom), and reserve a stark opposing cool hue (ice-cyan and clipped white) exclusively for the small foreground subject.",
+      "whyItWorks": "Simultaneous warm-cool contrast steals visual priority away from raw pixel area. Even though the character occupies only a small fraction of the lower-right corner, her unique cool temperature cuts instantaneously through the warm darkness, preventing the colossal red typography from swallowing the human core of the shot.",
+      "whenToUse": "When placing a small or shadowed subject against huge graphic titles, dense particle systems, chaotic battle backgrounds, or expansive moody landscapes where the subject would otherwise get lost.",
+      "whenToAvoid": "Avoid when a scene calls for naturalistic color harmony, multiple competing focal characters of equal weight, or when footage already contains scattered bright cool highlights that would dilute the accent.",
+      "confidence": 0.92,
+      "weight": 1.18,
+      "sourceRefIds": [
+        "ref_1798401614514_66b8",
+        "ref_1798402191099_f0a0"
+      ],
+      "sourceRefNames": [
+        "Screenshot 2026 12 26 151239"
+      ],
+      "updatedAt": "2026-12-27T20:09:51.099Z"
+    },
+    {
+      "id": "pr_1798401614515_f917",
+      "category": "vfx_compositing",
+      "title": "Unified Optical Glass Layering",
+      "principle": "Bind sharp digital, animated, or multi-layer composited elements together by passing a shared optical layer over the whole frame—combining directional specular flare streaks, soft highlight halation, suspended micro-dust, and radial RGB chromatic aberration that intensifies toward the frame edges.",
+      "whyItWorks": "Disparate assets (clean character lines, flat vector type, dark haze plates) betray themselves when each layer exhibits a different level of clinical sharpness. Shared lens imperfections simulate a single physical glass optic capturing everything simultaneously, making heavy stylization feel raw, cohesive, and cinematic rather than pasted together.",
+      "whenToUse": "When marrying crisp 2D/3D renders or stark typography with live-action textures, heavy emotional peaks, memory flashbacks, or high-energy AMV impact moments.",
+      "whenToAvoid": "Avoid stacking heavy chromatic aberration and blinding flares indiscriminately across calm exposition, clean commercial shots, or every consecutive cut—echoing our guardrail against gratuitous effects—since constant lens chaos fatigues the eye and dulls true impact beats.",
+      "confidence": 0.88,
+      "weight": 1.18,
+      "sourceRefIds": [
+        "ref_1798401614514_66b8",
+        "ref_1798402191099_f0a0"
+      ],
+      "sourceRefNames": [
+        "Screenshot 2026 12 26 151239"
+      ],
+      "updatedAt": "2026-12-27T20:09:51.099Z"
+    },
+    {
+      "id": "pr_1798401614514_a367",
+      "category": "typography",
+      "title": "Submerged Environmental Typography via Occlusion and Light Falloff",
+      "principle": "Composite oversized title typography behind the foreground subject, atmospheric haze, dust particles, and directional light rays rather than floating it flatly on the top layer; shape its luminance unevenly with an ambient falloff mask so letters flare brightly near the light source and sink organically into shadow away from it.",
+      "whyItWorks": "Uneven illumination and partial occlusion fool the eye into perceiving text as physical architecture inside the scene rather than an aftermarket caption. As 'SAVE' catches warm light while 'ME' recedes into darkness, legibility itself becomes an emotional metaphor—echoing a voice fading out—while avoiding the sterile look of uniform-opacity overlay text.",
+      "whenToUse": "When lyric hits, internal monologues, chapter titles, or thematic keywords need to feel deeply integrated into dramatic, atmospheric, or emotionally charged footage without breaking cinematic immersion.",
+      "whenToAvoid": "Avoid for informational lower-thirds, fast subtitle dialogue, tutorials, or busy daytime shots where instantaneous uniform legibility is functionally required.",
+      "confidence": 0.9,
+      "weight": 1.18,
+      "sourceRefIds": [
+        "ref_1798401614514_66b8",
+        "ref_1798402191099_f0a0"
+      ],
+      "sourceRefNames": [
+        "Screenshot 2026 12 26 151239"
+      ],
+      "updatedAt": "2026-12-27T20:09:51.099Z"
+    }
+  ],
+  "identity": {
+    "manifesto": "Apprentice editor evolving from single-frame optical compositing into high-tempo rhythmic architecture—pairing disciplined 145 BPM micro-cut density, polarity hard cuts, and brief blur bridges with integrated typography and strict honesty about temporal unknowns.",
+    "signatureStrengths": [
+      "Beat-locked rhythmic phrasing with intentional contrast between micro-cut tension and elongated release holds",
+      "Luminance and color-temperature polarity flips that turn purposeful hard cuts into visual drum hits",
+      "Scene-integrated and peripheral typography shaped by occlusion, haze, and negative-space hierarchy",
+      "Warm-versus-cool accent isolation and dual-anchor framing for instant focal clarity",
+      "Non-destructive timeline reasoning with explicit honesty about unverified temporal mechanics"
+    ],
+    "preferredCombos": [
+      "Sub-second fast-cut bursts (<=0.7s) + rare 3-4s hold breathers + hard cuts on polarity flips",
+      "Isolated cool rim-lit foreground subject + cohesive warm-amber/crimson environment + razor-thin diagonal flare leading line",
+      "Minimal glowing peripheral typography + pitch-dark void + crisp circular masked character focal point"
+    ],
+    "guardrails": [
+      "Avoid: Use clean hard cuts or subtle light leaks in calm sections instead of glitch.",
+      "Never stack consecutive slow transitions or dissolve over fast rhythmic drops",
+      "Acknowledge uncertainty explicitly when a technique cannot be reliably inferred from a reference",
+      "Prefer purposeful hard cuts over gratuitous effects"
+    ],
+    "maturityLevel": "Journeyman",
+    "updatedAt": "2026-12-27T20:14:56.728Z"
+  },
+  "feedback": [
+    {
+      "rating": "reject",
+      "scope": "transition",
+      "summary": "Avoid repetitive glitch cuts during emotional slow moments",
+      "lesson": "Use clean hard cuts or subtle light leaks in calm sections instead of glitch.",
+      "id": "fb_1798402496728_18ad",
+      "createdAt": "2026-12-27T20:14:56.728Z"
+    }
+  ],
+  "lastCritique": {
+    "id": "crit_cb17954c",
+    "createdAt": "2026-12-27T20:17:07.661Z",
+    "overallScore": 7.4,
+    "summary": "Strong beat-locked drop and warm optical bloom resolution, undermined by flat velocity curves and over-dense mid-volley pacing.",
+    "strengths": [
+      "Pre-drop black void (#4) sets up the double-time eye cut-in (#5) cleanly.",
+      "Polarity flash (#7) and exposure flash (#11) deliver sharp hard-cut energy.",
+      "Warm optical bloom outro (#22-#27) matches the creative brief and color grade."
+    ],
+    "weaknesses": [
+      "Every clip uses a flat velocity curve, robbing the climax of kinetic snap.",
+      "Volley clips #8-#20 repeat 0.55s durations with zero rhythmic variation.",
+      "Consecutive light_leak/burn_bloom transitions in the outro soften pacing unnecessarily."
+    ],
+    "dimensions": [
+      {
+        "key": "flow",
+        "label": "Flow",
+        "score": 7,
+        "assessment": "Opening and drop flow well, but uniform 0.55s mid-section cuts feel mechanical."
+      },
+      {
+        "key": "cut_intentionality",
+        "label": "Cut Intentionality",
+        "score": 8,
+        "assessment": "Polarity flips and the black-card breather show clear, purposeful cut motivation."
+      },
+      {
+        "key": "music_pacing",
+        "label": "Music Pacing",
+        "score": 8,
+        "assessment": "All cuts lock to 109 BPM with a crisp double-time eye cut-in drop."
+      },
+      {
+        "key": "transitions",
+        "label": "Transitions",
+        "score": 7,
+        "assessment": "Good hard-cut ratio (58%), though outro bloom and leak transitions linger slightly long."
+      },
+      {
+        "key": "color_consistency",
+        "label": "Color Consistency",
+        "score": 8,
+        "assessment": "Warm-dark grade with 0.28 halation and 0.34 vignette supports the atmospheric brief."
+      },
+      {
+        "key": "sound_design",
+        "label": "Sound Design",
+        "score": 7,
+        "assessment": "Audio is attached and beat-locked, though impact ramps would heighten hit perception."
+      },
+      {
+        "key": "storytelling",
+        "label": "Storytelling",
+        "score": 7,
+        "assessment": "Clear tension-drop-bloom arc, though text cues could breathe better at the climax."
+      },
+      {
+        "key": "overall_polish",
+        "label": "Overall Polish",
+        "score": 7,
+        "assessment": "Cohesive foundation that needs velocity shaping and minor grade/transition tightening."
+      }
+    ],
+    "refinements": [
+      {
+        "reason": "Add an impact_ramp velocity curve to give the eye cut-in drop real snap.",
+        "clipIndex": 5,
+        "clipPatch": {
+          "velocityCurve": "impact_ramp",
+          "shake": 0.32
+        }
+      },
+      {
+        "reason": "Peak gaze climax shot needs speed ramping to stand out from surrounding 0.55s cuts.",
+        "clipIndex": 17,
+        "clipPatch": {
+          "velocityCurve": "ramp_down",
+          "cutInZoom": 1.4
+        }
+      },
+      {
+        "reason": "Replace overlapping light_leak with a clean cut to preserve calm section discipline.",
+        "clipIndex": 25,
+        "clipPatch": {
+          "transitionIn": "cut",
+          "transitionDuration": 0.1
+        }
+      },
+      {
+        "reason": "Subtly deepen contrast and warmth to reinforce haze-lifted shadows and optical bloom.",
+        "gradePatch": {
+          "contrast": 1.22,
+          "warmth": 0.18,
+          "halation": 0.32
+        }
+      }
+    ],
+    "appliedCount": 4
+  },
+  "lastDirectorLog": {
+    "creativeVision": "A dark, high-tension cinematic arc rooted in composed wide framing that fractures at the 4.28s drop into double-time eye-trace cut-ins, polarity hard cuts, and unified optical bloom.",
+    "emotionalArc": "Restrained anticipation and shadow-lifted dread erupt into violent kinetic confrontation before exhaling into a warm, halated optical release.",
+    "originalIdentityNote": "Cross-pollinates sub-second micro-cut bursts and luminance polarity flips with warm-shadow haze lifting, isolated cyan accents, and negative-space typography.",
+    "pacingRationale": "Locks to 109 BPM (0.550s beat) with 1.1s composed openers, a brief black intertitle breather before the 4.28s drop, dense 0.28s–0.55s double-time volleys on peak energy, and elongated 1.1s–1.65s release holds.",
+    "colorRationale": "Anchors low-key wide shots in haze-lifted charcoal-amber warmth so the icy-cyan energy of shot_c179_013 and bright daytime exteriors of Sasuke clips pop as stark polarity flips, bound together with subtle halation and edge chromatic aberration.",
+    "principlesApplied": [
+      {
+        "title": "Micro-Cut Density Anchored by Macro Breathers",
+        "category": "pacing",
+        "sourceRefs": [
+          "Screen Recording 2026 12 26 045801"
+        ],
+        "howApplied": "Pairs composed 1.1s–1.65s establishing and release holds with rapid 0.28s–0.55s double-time volley cuts during the drop and climax."
+      },
+      {
+        "title": "Luminance & Palette Polarity Flips as Hard-Cut Energy",
+        "category": "transitions",
+        "sourceRefs": [
+          "Screen Recording 2026 12 26 045801"
+        ],
+        "howApplied": "Uses hard cuts directly between dark low-luma wide frames (37–64) and high-key bright/cyan closeups (137–161) to turn edits into visual drum hits."
+      },
+      {
+        "title": "Isolated Complementary Accent for Instant Subject Hierarchy",
+        "category": "color",
+        "sourceRefs": [
+          "Screenshot 2026 12 26 151239"
+        ],
+        "howApplied": "Keeps the overall grade warm and haze-lifted in the shadows while letting the cool ice-cyan energy in shot_c179_013 pierce the frame on the drop."
+      },
+      {
+        "title": "Unified Optical Glass Layering",
+        "category": "vfx_compositing",
+        "sourceRefs": [
+          "Screenshot 2026 12 26 151239"
+        ],
+        "howApplied": "Applies subtle global halation, vignette, and radial chromatic aberration to marry dark interior frames with sharp action shots."
+      },
+      {
+        "title": "Minimal Peripheral Lettering Framing a Masked Subject",
+        "category": "typography",
+        "sourceRefs": [
+          "Screen Recording 2026 12 26 045801"
+        ],
+        "howApplied": "Places sparse thin_glow and scene_ink captions strictly in negative space on key narrative beats rather than crowding every cut."
+      }
+    ],
+    "uncertainties": [
+      "Exact transient peaks beyond the reported 4.28s drop inside the 109 BPM track are unverified.",
+      "Only four representative thumbnails were inspected; internal frame-by-frame motion vectors of unselected clips are inferred from metadata.",
+      "Out-of-frame eye-trace positions on rapid volley cuts may require minor micro-repositioning during final fine-cut."
+    ]
+  }
+}

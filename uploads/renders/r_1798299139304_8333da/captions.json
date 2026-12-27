@@ -1,0 +1,285 @@
+[
+  {
+    "caption_id": 1,
+    "text": "ITACHI UCHIHA",
+    "subtext": "ACT I",
+    "start_frame": 89,
+    "end_frame": 120,
+    "whisper_start_frame": 89,
+    "clip_index": 6,
+    "style": "character_title",
+    "tone": "white",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 115,
+        "opacity": 0,
+        "blur": 10,
+        "tracking": 300
+      },
+      {
+        "frame_offset": 4,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "tracking": 200
+      }
+    ]
+  },
+  {
+    "caption_id": 2,
+    "text": "EVERYTHING LITTY",
+    "start_frame": 125,
+    "end_frame": 147,
+    "whisper_start_frame": 121,
+    "clip_index": 7,
+    "style": "impact",
+    "tone": "crimson",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 160,
+        "opacity": 255,
+        "blur": 12,
+        "shake_x": 0,
+        "rotation": -1.5,
+        "rgb_split": 6
+      },
+      {
+        "frame_offset": 3,
+        "scale": 108,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 6,
+        "rotation": 0,
+        "rgb_split": 3
+      },
+      {
+        "frame_offset": 6,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": -4,
+        "rotation": 0,
+        "rgb_split": 0
+      },
+      {
+        "frame_offset": 9,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 0,
+        "rotation": 0,
+        "rgb_split": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 3,
+    "text": "I BROKE OUT",
+    "start_frame": 214,
+    "end_frame": 225,
+    "whisper_start_frame": 214,
+    "clip_index": 12,
+    "style": "lyric_box",
+    "tone": "white",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 4,
+    "text": "MILLIES THEY",
+    "start_frame": 268,
+    "end_frame": 283,
+    "whisper_start_frame": 268,
+    "clip_index": 16,
+    "style": "punch_quote",
+    "tone": "white",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 80,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 3,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 6,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 5,
+    "text": "KNOT I CREATED",
+    "start_frame": 301,
+    "end_frame": 317,
+    "whisper_start_frame": 301,
+    "clip_index": 18,
+    "style": "lyric_box",
+    "tone": "white",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 6,
+    "text": "SASUKE",
+    "subtext": "ACT II",
+    "start_frame": 448,
+    "end_frame": 479,
+    "whisper_start_frame": 448,
+    "clip_index": 29,
+    "style": "character_title",
+    "tone": "white",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 115,
+        "opacity": 0,
+        "blur": 10,
+        "tracking": 300
+      },
+      {
+        "frame_offset": 4,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "tracking": 200
+      }
+    ]
+  },
+  {
+    "caption_id": 7,
+    "text": "SASUKE",
+    "start_frame": 481,
+    "end_frame": 491,
+    "whisper_start_frame": 481,
+    "clip_index": 30,
+    "style": "bg_giant_name",
+    "tone": "crimson",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 100,
+        "opacity": 210,
+        "blur": 0
+      },
+      {
+        "frame_offset": 24,
+        "scale": 105,
+        "opacity": 210,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 8,
+    "text": "LIMIT BREAK",
+    "start_frame": 722,
+    "end_frame": 747,
+    "whisper_start_frame": 722,
+    "clip_index": 48,
+    "style": "technique",
+    "tone": "gold",
+    "position_y": 0.78,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 100,
+        "scale_x": 60,
+        "opacity": 0,
+        "blur": 20
+      },
+      {
+        "frame_offset": 4,
+        "scale": 100,
+        "scale_x": 110,
+        "opacity": 255,
+        "blur": 2
+      },
+      {
+        "frame_offset": 7,
+        "scale": 100,
+        "scale_x": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 9,
+    "text": "XADER",
+    "subtext": "@tiktok · @instagram · @youtube",
+    "start_frame": 737,
+    "end_frame": 823,
+    "whisper_start_frame": 737,
+    "clip_index": 48,
+    "style": "outro",
+    "tone": "white",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 96,
+        "opacity": 0,
+        "blur": 6
+      },
+      {
+        "frame_offset": 12,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  }
+]

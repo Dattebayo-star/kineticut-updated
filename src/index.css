@@ -1,0 +1,220 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Barlow Condensed", "Plus Jakarta Sans", sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #08080B;
+  --bg-canvas: #0B0B0F;
+  --bg-panel: #111116;
+  --bg-surface: #16161E;
+  --bg-elevated: #1D1D27;
+  --bg-hover: #252532;
+  --border-hairline: #22222E;
+  --border-subtle: #282836;
+  --border-strong: #363648;
+  --text-primary: #F4F4F7;
+  --text-secondary: #A1A1B0;
+  --text-muted: #717182;
+  --accent-crimson: #E53935;
+  --accent-crimson-hover: #F04B47;
+  --accent-ai: #8B5CF6;
+  --accent-ai-hover: #9F75FF;
+  --accent-cyan: #22D3EE;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Precision darkroom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272734;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3B3B4D;
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Subtle darkroom matte backdrop for video stage */
+.stage-matte {
+  background-color: #07070A;
+  background-image: radial-gradient(circle at 50% 45%, #12121A 0%, #07070A 72%);
+}
+
+/* Tactile resize splitters (Premiere / DaVinci style) */
+.studio-splitter-v {
+  width: 5px;
+  cursor: col-resize;
+  background: #14141B;
+  border-left: 1px solid #20202C;
+  border-right: 1px solid #20202C;
+  transition: background-color 140ms ease, border-color 140ms ease;
+  position: relative;
+  flex-shrink: 0;
+  z-index: 15;
+}
+
+.studio-splitter-v:hover,
+.studio-splitter-v[data-dragging="true"] {
+  background: rgba(229, 57, 53, 0.25);
+  border-color: rgba(229, 57, 53, 0.65);
+}
+
+.studio-splitter-h {
+  height: 5px;
+  cursor: row-resize;
+  background: #14141B;
+  border-top: 1px solid #20202C;
+  border-bottom: 1px solid #20202C;
+  transition: background-color 140ms ease, border-color 140ms ease;
+  position: relative;
+  flex-shrink: 0;
+  z-index: 15;
+}
+
+.studio-splitter-h:hover,
+.studio-splitter-h[data-dragging="true"] {
+  background: rgba(229, 57, 53, 0.25);
+  border-color: rgba(229, 57, 53, 0.65);
+}
+
+/* Precision range sliders matching DaVinci Resolve / Premiere Pro */
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  background: #272734;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: #F4F4F7;
+  border: 1.5px solid #0B0B0F;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  transition: transform 120ms ease, background-color 120ms ease;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb:hover {
+  background: #E53935;
+  transform: scale(1.15);
+}
+
+input[type="range"].studio-slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: #F4F4F7;
+  border: 1.5px solid #0B0B0F;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  transition: transform 120ms ease, background-color 120ms ease;
+}
+
+input[type="range"].studio-slider-ai {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  background: #262438;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].studio-slider-ai::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  background: #C4B5FD;
+  border: 1.5px solid #0B0B0F;
+  cursor: pointer;
+  transition: transform 120ms ease, background-color 120ms ease;
+}
+
+input[type="range"].studio-slider-ai::-webkit-slider-thumb:hover {
+  background: #8B5CF6;
+  transform: scale(1.15);
+}
+
+/* Subtle panel fade-in */
+@keyframes panelEnter {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.studio-panel-enter {
+  animation: panelEnter 150ms ease-out;
+}
+
+/* AI processing subtle indeterminate progress bar */
+@keyframes aiProgressSlide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(300%);
+  }
+}
+
+.ai-progress-bar {
+  animation: aiProgressSlide 1.35s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .studio-panel-enter,
+  .ai-progress-bar {
+    animation: none;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}

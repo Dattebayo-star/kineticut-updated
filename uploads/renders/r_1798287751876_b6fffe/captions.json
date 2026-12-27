@@ -1,0 +1,309 @@
+[
+  {
+    "caption_id": 1,
+    "text": "ITACHI UCHIHA",
+    "subtext": "ACT I",
+    "start_frame": 91,
+    "end_frame": 122,
+    "whisper_start_frame": 91,
+    "clip_index": 6,
+    "style": "character_title",
+    "tone": "white",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 115,
+        "opacity": 0,
+        "blur": 10,
+        "tracking": 300
+      },
+      {
+        "frame_offset": 4,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "tracking": 200
+      }
+    ]
+  },
+  {
+    "caption_id": 2,
+    "text": "OVERDRIVE",
+    "start_frame": 127,
+    "end_frame": 156,
+    "whisper_start_frame": 127,
+    "clip_index": 7,
+    "style": "impact",
+    "tone": "cyan",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 160,
+        "opacity": 255,
+        "blur": 12,
+        "shake_x": 0,
+        "rotation": -1.5,
+        "rgb_split": 6
+      },
+      {
+        "frame_offset": 3,
+        "scale": 108,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 6,
+        "rotation": 0,
+        "rgb_split": 3
+      },
+      {
+        "frame_offset": 6,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": -4,
+        "rotation": 0,
+        "rgb_split": 0
+      },
+      {
+        "frame_offset": 9,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 0,
+        "rotation": 0,
+        "rgb_split": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 3,
+    "text": "RUN IT",
+    "start_frame": 207,
+    "end_frame": 218,
+    "whisper_start_frame": 207,
+    "clip_index": 11,
+    "style": "retro_pixel",
+    "tone": "cyan",
+    "position_y": 0.78,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 255,
+        "blur": 4,
+        "shake_y": 2,
+        "rgb_split": 4
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0,
+        "shake_y": -2,
+        "rgb_split": 2
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_y": 0,
+        "rgb_split": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 4,
+    "text": "ME A LEGEND",
+    "start_frame": 341,
+    "end_frame": 351,
+    "whisper_start_frame": 336,
+    "clip_index": 19,
+    "style": "impact",
+    "tone": "cyan",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 160,
+        "opacity": 255,
+        "blur": 12,
+        "shake_x": 0,
+        "rotation": -1.5,
+        "rgb_split": 6
+      },
+      {
+        "frame_offset": 3,
+        "scale": 108,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 6,
+        "rotation": 0,
+        "rgb_split": 3
+      },
+      {
+        "frame_offset": 6,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": -4,
+        "rotation": 0,
+        "rgb_split": 0
+      },
+      {
+        "frame_offset": 9,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 0,
+        "rotation": 0,
+        "rgb_split": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 5,
+    "text": "SASUKE",
+    "subtext": "ACT II",
+    "start_frame": 464,
+    "end_frame": 495,
+    "whisper_start_frame": 464,
+    "clip_index": 27,
+    "style": "character_title",
+    "tone": "white",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 115,
+        "opacity": 0,
+        "blur": 10,
+        "tracking": 300
+      },
+      {
+        "frame_offset": 4,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "tracking": 200
+      }
+    ]
+  },
+  {
+    "caption_id": 6,
+    "text": "SASUKE",
+    "start_frame": 497,
+    "end_frame": 521,
+    "whisper_start_frame": 497,
+    "clip_index": 28,
+    "style": "bg_giant_name",
+    "tone": "crimson",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 100,
+        "opacity": 210,
+        "blur": 0
+      },
+      {
+        "frame_offset": 24,
+        "scale": 105,
+        "opacity": 210,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 7,
+    "text": "ZERO FEAR",
+    "start_frame": 701,
+    "end_frame": 712,
+    "whisper_start_frame": 701,
+    "clip_index": 40,
+    "style": "lyric_box",
+    "tone": "cyan",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 8,
+    "text": "CYBERPSYCHOSIS",
+    "start_frame": 753,
+    "end_frame": 779,
+    "whisper_start_frame": 753,
+    "clip_index": 43,
+    "style": "technique",
+    "tone": "cyan",
+    "position_y": 0.78,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 100,
+        "scale_x": 60,
+        "opacity": 0,
+        "blur": 20
+      },
+      {
+        "frame_offset": 4,
+        "scale": 100,
+        "scale_x": 110,
+        "opacity": 255,
+        "blur": 2
+      },
+      {
+        "frame_offset": 7,
+        "scale": 100,
+        "scale_x": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 9,
+    "text": "XADER",
+    "subtext": "@tiktok · @instagram · @youtube",
+    "start_frame": 772,
+    "end_frame": 858,
+    "whisper_start_frame": 772,
+    "clip_index": 43,
+    "style": "outro",
+    "tone": "white",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 96,
+        "opacity": 0,
+        "blur": 6
+      },
+      {
+        "frame_offset": 12,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  }
+]

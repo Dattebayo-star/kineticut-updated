@@ -1,0 +1,6 @@
+{
+  "name": "KinetiCut",
+  "description": "AI video editing studio that learns editing styles from reference videos and links, automates beat-synced edits with transitions and color grading, renders 3D cinematic captions, and exports up to 4K 60fps HDR10.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

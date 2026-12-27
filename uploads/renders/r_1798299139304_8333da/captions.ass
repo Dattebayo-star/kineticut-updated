@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: LyricBox,DejaVu Sans,71,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,2,0,1,7,3,5,40,40,40,1
+Style: Impact,DejaVu Sans,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H70000000,-1,0,0,0,100,100,3,0,1,8,4,5,40,40,40,1
+Style: CharacterTitle,DejaVu Serif,89,&H00FFFFFF,&H00FFFFFF,&H00000000,&H55000000,-1,0,0,0,100,100,14,0,1,2,3,5,40,40,40,1
+Style: Technique,DejaVu Serif,99,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,-1,0,0,100,100,4,0,1,8,3,5,40,40,40,1
+Style: RetroPixel,DejaVu Sans Mono,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H88000000,-1,0,0,0,100,100,2,0,1,6,3,5,40,40,40,1
+Style: PunchQuote,DejaVu Sans,75,&H00FFFFFF,&H00FFFFFF,&H00000000,&H65000000,-1,-1,0,0,110,100,4,0,1,7,3,5,40,40,40,1
+Style: BgGiant,DejaVu Sans,259,&HFF000000,&HFF000000,&H38FFFFFF,&HFF000000,-1,0,0,0,105,105,8,0,1,5,0,5,10,10,10,1
+Style: Watermark,DejaVu Sans,45,&H45FFFFFF,&H45FFFFFF,&H45000000,&HFF000000,-1,0,0,0,100,100,3,0,1,3,0,5,24,24,24,1
+Style: CleanDialogue,DejaVu Sans,58,&H00FFFFFF,&H00FFFFFF,&H60000000,&H60000000,0,0,0,0,100,100,1,0,1,2,2,5,40,40,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:02.97,0:00:04.00,CharacterTitle,,0,0,0,,{\an5\pos(960,540)\alpha&HFF&\fscx115\fscy115\blur10\fsp21\t(0,133,0.45,\fscx100\fscy100\blur0\alpha&H00&\fsp14)}ITACHI UCHIHA
+Dialogue: 2,0:00:04.17,0:00:04.27,Impact,,0,0,0,,{\an5\pos(966,540)\1c&H002222FF&\3c&H00000000&\alpha&H66&\fscx160\fscy160\blur12\frz1.5}EVERYTHING LITTY
+Dialogue: 2,0:00:04.17,0:00:04.27,Impact,,0,0,0,,{\an5\pos(954,540)\1c&H00FFEE22&\3c&H00000000&\alpha&H66&\fscx160\fscy160\blur12\frz1.5}EVERYTHING LITTY
+Dialogue: 3,0:00:04.17,0:00:04.27,Impact,,0,0,0,,{\an5\pos(960,540)\1c&H003B3BFF&\alpha&H00&\fscx160\fscy160\blur12\frz1.5\t(0,100,0.45,\fscx108\fscy108\blur0\alpha&H00&)}EVERYTHING LITTY
+Dialogue: 2,0:00:04.27,0:00:04.37,Impact,,0,0,0,,{\an5\pos(969,540)\1c&H002222FF&\3c&H00000000&\alpha&H66&\fscx108\fscy108\blur1}EVERYTHING LITTY
+Dialogue: 2,0:00:04.27,0:00:04.37,Impact,,0,0,0,,{\an5\pos(963,540)\1c&H00FFEE22&\3c&H00000000&\alpha&H66&\fscx108\fscy108\blur1}EVERYTHING LITTY
+Dialogue: 3,0:00:04.27,0:00:04.37,Impact,,0,0,0,,{\an5\pos(966,540)\1c&H003B3BFF&\alpha&H00&\fscx108\fscy108\blur0\t(0,100,0.45,\fscx100\fscy100\blur0\alpha&H00&)}EVERYTHING LITTY
+Dialogue: 3,0:00:04.37,0:00:04.47,Impact,,0,0,0,,{\an5\pos(956,540)\1c&H003B3BFF&\alpha&H00&\fscx100\fscy100\blur0}EVERYTHING LITTY
+Dialogue: 3,0:00:04.47,0:00:04.90,Impact,,0,0,0,,{\an5\pos(960,540)\1c&H003B3BFF&\alpha&H00&\fscx100\fscy100\blur0}EVERYTHING LITTY
+Dialogue: 2,0:00:07.13,0:00:07.50,LyricBox,,0,0,0,,{\an5\pos(960,540)\alpha&HFF&\fscx130\fscy130\blur8\t(0,67,0.45,\fscx105\fscy105\blur0\alpha&H00&)\t(67,167,0.45,\fscx100\fscy100\blur0\alpha&H00&)}I BROKE OUT
+Dialogue: 2,0:00:08.93,0:00:09.43,PunchQuote,,0,0,0,,{\an5\pos(960,540)\alpha&HFF&\fscx80\fscy80\blur8\t(0,100,0.45,\fscx105\fscy105\blur0\alpha&H00&)\t(100,200,0.45,\fscx100\fscy100\blur0\alpha&H00&)}"MILLIES THEY"
+Dialogue: 2,0:00:10.03,0:00:10.57,LyricBox,,0,0,0,,{\an5\pos(960,540)\alpha&HFF&\fscx130\fscy130\blur8\t(0,67,0.45,\fscx105\fscy105\blur0\alpha&H00&)\t(67,167,0.45,\fscx100\fscy100\blur0\alpha&H00&)}KNOT I CREATED
+Dialogue: 2,0:00:14.93,0:00:15.97,CharacterTitle,,0,0,0,,{\an5\pos(960,540)\alpha&HFF&\fscx115\fscy115\blur10\fsp21\t(0,133,0.45,\fscx100\fscy100\blur0\alpha&H00&\fsp14)}SASUKE
+Dialogue: 0,0:00:16.03,0:00:16.37,BgGiant,,0,0,0,,{\an5\pos(960,540)\alpha&H2D&\fscx100\fscy100\blur0\t(0,800,0.45,\fscx105\fscy105\blur0\alpha&H2D&)}SASUKE
+Dialogue: 2,0:00:24.07,0:00:24.90,Technique,,0,0,0,,{\an5\pos(960,842)\1c&H0048C8FF&\alpha&HFF&\fscx60\fscy100\blur20\t(0,133,0.45,\fscx110\fscy100\blur2\alpha&H00&)\t(133,233,0.45,\fscx100\fscy100\blur0\alpha&H00&)}LIMIT BREAK

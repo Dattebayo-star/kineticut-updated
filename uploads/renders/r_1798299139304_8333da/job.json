@@ -1,0 +1,63 @@
+{
+  "id": "r_1798299139304_8333da",
+  "status": "done",
+  "progress": 100,
+  "stage": "Verified & Ready",
+  "jobDir": "/app/applet/uploads/renders/r_1798299139304_8333da",
+  "outputPath": "/app/applet/uploads/renders/r_1798299139304_8333da/final.mp4",
+  "outputName": "auto-edit-monster-trio-1080p-30fps.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 27.43,
+  "verification": {
+    "passed": true,
+    "fps": 30,
+    "totalCuts": 50,
+    "hardCutRatio": 0.57,
+    "fastSectionCuts": 47,
+    "fastSectionBeats": 39,
+    "captionCount": 9,
+    "drawnOverlaysCount": 0,
+    "checks": [
+      {
+        "id": "cuts_on_beats",
+        "label": "Beat-Locked Cuts (Fast Sections)",
+        "passed": true,
+        "detail": "47 fast cuts across 39 fast beats · 57% hard cuts"
+      },
+      {
+        "id": "distinct_frames",
+        "label": "Distinct Consecutive Source Frames",
+        "passed": true,
+        "detail": "All 47 footage shots cut cleanly to distinct source frames"
+      },
+      {
+        "id": "no_ken_burns",
+        "label": "No >1s Zoom-Only / Ken Burns",
+        "passed": true,
+        "detail": "Zoom punches strictly ease-out over 4–8 frames on new shots only"
+      },
+      {
+        "id": "transition_discipline",
+        "label": "Real Timeline Transitions Only",
+        "passed": true,
+        "detail": "Zero fast-section dissolves · Zero consecutive slow transitions"
+      },
+      {
+        "id": "caption_keyframes",
+        "label": "Keyframe Captions on Settled Frames",
+        "passed": true,
+        "detail": "9 caption tracks verified in captions.json · Zero blur/flash overlap"
+      },
+      {
+        "id": "no_drawn_graphics",
+        "label": "Zero Drawn Lines / Shapes / Boxes",
+        "passed": true,
+        "detail": "100% real FFmpeg timeline operations — zero drawn overlay graphics"
+      }
+    ]
+  },
+  "createdAt": 1798299139307,
+  "sizeBytes": 15990832
+}

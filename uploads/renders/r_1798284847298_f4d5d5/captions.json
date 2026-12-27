@@ -1,0 +1,659 @@
+[
+  {
+    "caption_id": 1,
+    "text": "UCHIHA",
+    "start_frame": 48,
+    "end_frame": 79,
+    "whisper_start_frame": 48,
+    "clip_index": 3,
+    "style": "character_title",
+    "tone": "white",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 115,
+        "opacity": 0,
+        "blur": 10,
+        "tracking": 300
+      },
+      {
+        "frame_offset": 4,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "tracking": 200
+      }
+    ]
+  },
+  {
+    "caption_id": 2,
+    "text": "EVERYTHING",
+    "start_frame": 90,
+    "end_frame": 97,
+    "whisper_start_frame": 90,
+    "clip_index": 4,
+    "style": "impact",
+    "tone": "crimson",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 160,
+        "opacity": 255,
+        "blur": 12,
+        "shake_x": 0,
+        "rotation": -1.5,
+        "rgb_split": 6
+      },
+      {
+        "frame_offset": 3,
+        "scale": 108,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 6,
+        "rotation": 0,
+        "rgb_split": 3
+      },
+      {
+        "frame_offset": 6,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": -4,
+        "rotation": 0,
+        "rgb_split": 0
+      },
+      {
+        "frame_offset": 9,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 0,
+        "rotation": 0,
+        "rgb_split": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 3,
+    "text": "LITTY,",
+    "start_frame": 102,
+    "end_frame": 111,
+    "whisper_start_frame": 102,
+    "clip_index": 5,
+    "style": "lyric_box",
+    "tone": "white",
+    "position_y": 0.48,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 4,
+    "text": "LOVE",
+    "start_frame": 114,
+    "end_frame": 121,
+    "whisper_start_frame": 114,
+    "clip_index": 6,
+    "style": "lyric_box",
+    "tone": "white",
+    "position_y": 0.48,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 5,
+    "text": "WHEN",
+    "start_frame": 122,
+    "end_frame": 129,
+    "whisper_start_frame": 120,
+    "clip_index": 6,
+    "style": "lyric_box",
+    "tone": "white",
+    "position_y": 0.48,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 6,
+    "text": "TO",
+    "start_frame": 150,
+    "end_frame": 157,
+    "whisper_start_frame": 150,
+    "clip_index": 8,
+    "style": "lyric_box",
+    "tone": "white",
+    "position_y": 0.48,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 7,
+    "text": "BROKE",
+    "start_frame": 171,
+    "end_frame": 178,
+    "whisper_start_frame": 171,
+    "clip_index": 10,
+    "style": "lyric_box",
+    "tone": "white",
+    "position_y": 0.48,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 8,
+    "text": "OUT",
+    "start_frame": 179,
+    "end_frame": 186,
+    "whisper_start_frame": 177,
+    "clip_index": 10,
+    "style": "lyric_box",
+    "tone": "white",
+    "position_y": 0.48,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 9,
+    "text": "NOTCH.",
+    "start_frame": 186,
+    "end_frame": 201,
+    "whisper_start_frame": 186,
+    "clip_index": 11,
+    "style": "impact",
+    "tone": "crimson",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 160,
+        "opacity": 255,
+        "blur": 12,
+        "shake_x": 0,
+        "rotation": -1.5,
+        "rgb_split": 6
+      },
+      {
+        "frame_offset": 3,
+        "scale": 108,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 6,
+        "rotation": 0,
+        "rgb_split": 3
+      },
+      {
+        "frame_offset": 6,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": -4,
+        "rotation": 0,
+        "rgb_split": 0
+      },
+      {
+        "frame_offset": 9,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 0,
+        "rotation": 0,
+        "rgb_split": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 10,
+    "text": "SOME",
+    "start_frame": 208,
+    "end_frame": 215,
+    "whisper_start_frame": 207,
+    "clip_index": 12,
+    "style": "lyric_box",
+    "tone": "white",
+    "position_y": 0.48,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 11,
+    "text": "THAT",
+    "start_frame": 228,
+    "end_frame": 235,
+    "whisper_start_frame": 228,
+    "clip_index": 13,
+    "style": "lyric_box",
+    "tone": "white",
+    "position_y": 0.48,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 12,
+    "text": "KNOT.",
+    "start_frame": 249,
+    "end_frame": 263,
+    "whisper_start_frame": 249,
+    "clip_index": 15,
+    "style": "impact",
+    "tone": "crimson",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 160,
+        "opacity": 255,
+        "blur": 12,
+        "shake_x": 0,
+        "rotation": -1.5,
+        "rgb_split": 6
+      },
+      {
+        "frame_offset": 3,
+        "scale": 108,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 6,
+        "rotation": 0,
+        "rgb_split": 3
+      },
+      {
+        "frame_offset": 6,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": -4,
+        "rotation": 0,
+        "rgb_split": 0
+      },
+      {
+        "frame_offset": 9,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 0,
+        "rotation": 0,
+        "rgb_split": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 13,
+    "text": "I",
+    "start_frame": 265,
+    "end_frame": 272,
+    "whisper_start_frame": 264,
+    "clip_index": 16,
+    "style": "lyric_box",
+    "tone": "white",
+    "position_y": 0.48,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 14,
+    "text": "HISTORY,",
+    "start_frame": 279,
+    "end_frame": 291,
+    "whisper_start_frame": 279,
+    "clip_index": 17,
+    "style": "lyric_box",
+    "tone": "white",
+    "position_y": 0.48,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 130,
+        "opacity": 0,
+        "blur": 8
+      },
+      {
+        "frame_offset": 2,
+        "scale": 105,
+        "opacity": 255,
+        "blur": 0
+      },
+      {
+        "frame_offset": 5,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 15,
+    "text": "IT",
+    "start_frame": 298,
+    "end_frame": 305,
+    "whisper_start_frame": 294,
+    "clip_index": 18,
+    "style": "impact",
+    "tone": "crimson",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 160,
+        "opacity": 255,
+        "blur": 12,
+        "shake_x": 0,
+        "rotation": -1.5,
+        "rgb_split": 6
+      },
+      {
+        "frame_offset": 3,
+        "scale": 108,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 6,
+        "rotation": 0,
+        "rgb_split": 3
+      },
+      {
+        "frame_offset": 6,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": -4,
+        "rotation": 0,
+        "rgb_split": 0
+      },
+      {
+        "frame_offset": 9,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 0,
+        "rotation": 0,
+        "rgb_split": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 16,
+    "text": "MADE",
+    "start_frame": 306,
+    "end_frame": 313,
+    "whisper_start_frame": 297,
+    "clip_index": 18,
+    "style": "impact",
+    "tone": "crimson",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 160,
+        "opacity": 255,
+        "blur": 12,
+        "shake_x": 0,
+        "rotation": -1.5,
+        "rgb_split": 6
+      },
+      {
+        "frame_offset": 3,
+        "scale": 108,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 6,
+        "rotation": 0,
+        "rgb_split": 3
+      },
+      {
+        "frame_offset": 6,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": -4,
+        "rotation": 0,
+        "rgb_split": 0
+      },
+      {
+        "frame_offset": 9,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 0,
+        "rotation": 0,
+        "rgb_split": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 17,
+    "text": "ME",
+    "start_frame": 314,
+    "end_frame": 321,
+    "whisper_start_frame": 303,
+    "clip_index": 18,
+    "style": "impact",
+    "tone": "crimson",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 160,
+        "opacity": 255,
+        "blur": 12,
+        "shake_x": 0,
+        "rotation": -1.5,
+        "rgb_split": 6
+      },
+      {
+        "frame_offset": 3,
+        "scale": 108,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 6,
+        "rotation": 0,
+        "rgb_split": 3
+      },
+      {
+        "frame_offset": 6,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": -4,
+        "rotation": 0,
+        "rgb_split": 0
+      },
+      {
+        "frame_offset": 9,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0,
+        "shake_x": 0,
+        "rotation": 0,
+        "rgb_split": 0
+      }
+    ]
+  },
+  {
+    "caption_id": 18,
+    "text": "XADER",
+    "subtext": "@tiktok · @instagram · @youtube",
+    "start_frame": 320,
+    "end_frame": 341,
+    "whisper_start_frame": 320,
+    "clip_index": 18,
+    "style": "outro",
+    "tone": "white",
+    "position_y": 0.5,
+    "keyframes": [
+      {
+        "frame_offset": 0,
+        "scale": 96,
+        "opacity": 0,
+        "blur": 6
+      },
+      {
+        "frame_offset": 12,
+        "scale": 100,
+        "opacity": 255,
+        "blur": 0
+      }
+    ]
+  }
+]
